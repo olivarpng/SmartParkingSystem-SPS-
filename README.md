@@ -99,15 +99,10 @@ Sensores Ultrassônicos
 * Baixo custo de implementação
 * Facilidade de expansão para estacionamentos maiores
 
-## Autor
+## Autores
 
-Olivar Neto
-
-Curso: Análise e Desenvolvimento de Sistemas
+Olivar Neto & grupo do 3º DS Etec Votuporanga
 
 ## Licença
 
 Projeto acadêmico desenvolvido para fins educacionais.
-
-```
-```
